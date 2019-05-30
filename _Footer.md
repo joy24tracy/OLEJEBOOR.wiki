@@ -1,1 +1,1 @@
-Thanks for visiting this page
+Thanks for visiting this page. This is the home of champions
